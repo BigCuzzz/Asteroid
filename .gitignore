@@ -9,3 +9,6 @@ game_state.jsonl
 
 # Virtual environments
 .venv
+
+#Private files
+improvements.md
